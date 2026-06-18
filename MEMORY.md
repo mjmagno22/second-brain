@@ -1,0 +1,3 @@
+- [GitHub Profile](github-profile.md) — User's GitHub profile: https://github.com/mjmagno22
+- [Obsidian Second Brain](obsidian-second-brain.md) — How this vault works with Claude Code
+- [Index](index.md) — Vault welcome page

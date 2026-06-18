@@ -1,0 +1,13 @@
+{
+  "alwaysUpdateLinks": true,
+  "newFileLocation": "folder",
+  "newFileFolderPath": "",
+  "attachmentFolderPath": "attachments",
+  "useMarkdownLinks": true,
+  "showUnsupportedFiles": true,
+  "spellcheck": true,
+  "tabSize": 2,
+  "vimMode": false,
+  "showLineNumber": true,
+  "readableLineLength": true
+}

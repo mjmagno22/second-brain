@@ -1,0 +1,13 @@
+# Obsidian
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache/
+.trash/
+
+# System
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# OneDrive conflict files
+conflict*
